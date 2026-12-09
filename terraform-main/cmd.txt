@@ -1,0 +1,19 @@
+winget install Hashicorp.Terraform
+terraform init
+terraform plan
+terraform apply -auto-approve
+docker ps
+docker network ls
+terraform state list
+
+open http://localhost:8081
+
+Change external = 8081 to external = 8082 in main.tf.
+  
+terraform plan
+terraform apply -auto-approve
+docker ps
+
+http://localhost:8082
+
+terraform destroy -auto-approve
